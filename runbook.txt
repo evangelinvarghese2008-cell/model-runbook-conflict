@@ -1,2 +1,8 @@
 Support runbook
-Escalation: contact team inbox.
+<<<<<<< HEAD
+Escalation: contact duty engineer.
+Before escalation: record the error message.
+=======
+Escalation: contact support lead.
+After escalation: record the ticket number.
+>>>>>>> origin/contributor/escalation
